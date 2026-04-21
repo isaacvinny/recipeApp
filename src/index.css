@@ -1,0 +1,259 @@
+*{
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+html,
+body,
+#root{
+    min-height: 100%;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+    background-image: url(./assets/images/Background4.jpeg);
+    background-position: right;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.front_page{
+    height: 100vh;
+}
+
+.front-text-container{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    color: #fff;
+}
+
+.front-text-container > h1{
+    font-size: 50px;
+    font-weight: 900;
+    text-shadow: 5px 5px 2px #000;  
+}
+.front-text-container > h2{
+    font-size: 30px;
+    font-weight: 700;
+    text-shadow: 5px 5px 2px #000;    
+}
+
+.front-button{
+    margin-top: 20px;
+    width: 250px;
+    height: 40px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 7px;
+    border: 1px solid #000;
+    background: #3b0b0bd2;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.front-button:hover{
+    background: transparent;
+    border: 2px solid #000;
+    color: #000;
+}
+.front-button:active{
+    scale: 0.9;
+}
+
+.modal{
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(49,49,49,0.8);
+}
+
+.modal-main{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 500px;
+    width: 90%;
+    background: #fff;
+    box-shadow: 0 0 5px #000;
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.4s;
+}
+.modal-main > p{
+    padding-block: 15px;
+    font-size: 11px;
+}
+.btn-group{
+    display: flex;
+    gap: 10px;
+}
+.btn-group > .btn{
+    width: 100px;
+    height: 30px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 7px;
+    border: 1px solid #000;
+    background: #3b0b0bd2;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.btn-group > .btn:hover{
+    background: transparent;
+    border: 2px solid #000;
+    color: #000;
+}
+.btn-group > .btn:active{
+    scale: 0.9;
+}
+.btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+nav{
+    position: sticky;
+    top: 0;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fbfbfb;
+}
+nav > img{
+    width: 30px;
+}
+.navbar > h2{
+    font-size: 20px;
+    color: #000;
+}
+.navbar{
+    text-decoration: none;
+}
+
+.recipepage{
+    display: flex;
+    justify-content: center;
+}
+.recipepage-container{
+    width: 60%;
+    min-height: calc(100vh - 70px);
+    background-color: #fbfbfb;
+    display: flex;
+    flex-direction: column;
+    padding: 0 30px;
+}
+
+.recipepage-container > form{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+#ingredient-box{
+   height: 30px;
+   width: 50%;
+   padding-left: 10px;
+   border: 1px solid black;
+   border-radius: 5px;
+}
+#ingredient-btn{
+    width: 20%;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: #bb2626;
+    color: #fff;
+    transition: 0.4s ease;
+}
+#ingredient-btn:hover{
+    background: #861111;
+}
+#ingredient-btn:active{
+    scale: 0.9;
+}
+
+.recipe-list{
+    margin-top: 40px;
+}
+.ingred-list{
+    margin-top: 20px;
+}
+.ingred-list > li{
+    margin-bottom: 10px;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 50px 0 20px;
+    padding: 20px;
+    background: #f2eeee;
+    width: 90%;
+}
+.footer-text > h5{
+  margin-bottom: 5px;
+}
+.footer-text > p{
+  font-size: 11px;
+}
+.footer-button > button{
+    padding: 5px 8px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background: #bb2626;
+    color: #fff;
+    font-size: 10px;
+    transition: 0.4s ease;
+}
+.footer-button > button:hover{
+    background: #861111;
+}
+.footer-button > button:active{
+    scale: 0.9;
+}
+
+.suggested-recipe-container{
+    margin: 10px 0 20px;
+}
+
+@media(max-width: 850px){
+    .recipepage-container{
+        width: 70%;
+    }
+    #ingredient-btn{
+        width: 30%;
+    }
+}
+@media(max-width: 720px){
+    .recipepage-container{
+        width: 80%;
+    }
+    #ingredient-btn{
+        width: 30%;
+    }
+}
+@media(max-width: 640px){
+    #ingredient-btn{
+        width: 30%;
+    }
+}
+@media(max-width: 500px){
+    #ingredient-btn{
+        width: 40%;
+    }
+}
